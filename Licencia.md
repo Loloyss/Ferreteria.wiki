@@ -1,0 +1,1 @@
+Este proyecto se encuentra bajo la Licencia MIT. Puedes leer el archivo LICENSE para más información.
