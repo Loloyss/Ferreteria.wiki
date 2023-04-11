@@ -1,0 +1,1 @@
+<img src="https://github.com/Loloyss/Ferreteria/blob/main/Diagrama%20Base%20de%20Datos%20Ferreteria.png" />
